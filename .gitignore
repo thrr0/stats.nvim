@@ -1,0 +1,9 @@
+CLAUDE.md
+SPEC.md
+
+/tmp/stats_nvim_*.db
+
+.luarc.json
+.luarc.jsonc
+
+.DS_Store
