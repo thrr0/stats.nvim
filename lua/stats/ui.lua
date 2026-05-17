@@ -57,6 +57,7 @@ local function project_section_line(project)
 end
 
 local function aggregate(rows)
+  if type(rows) ~= "table" then return 0, 0, 0 end
   local duration, keystrokes, words = 0, 0, 0
   for _, row in ipairs(rows) do
     duration   = duration   + (row.duration   or 0)

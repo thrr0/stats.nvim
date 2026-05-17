@@ -67,7 +67,7 @@ function M.get_today()
     vim.notify("stats.nvim: get_today failed: " .. tostring(result), vim.log.levels.ERROR)
     return {}
   end
-  return result or {}
+  return type(result) == "table" and result or {}
 end
 
 function M.get_project(project)
@@ -79,7 +79,7 @@ function M.get_project(project)
     vim.notify("stats.nvim: get_project failed: " .. tostring(result), vim.log.levels.ERROR)
     return {}
   end
-  return result or {}
+  return type(result) == "table" and result or {}
 end
 
 function M.get_totals()
@@ -91,7 +91,7 @@ function M.get_totals()
     vim.notify("stats.nvim: get_totals failed: " .. tostring(result), vim.log.levels.ERROR)
     return {}
   end
-  return result or {}
+  return type(result) == "table" and result or {}
 end
 
 function M.get_last_n_days(n)
@@ -107,7 +107,7 @@ function M.get_last_n_days(n)
     vim.notify("stats.nvim: get_last_n_days failed: " .. tostring(result), vim.log.levels.ERROR)
     return {}
   end
-  return result or {}
+  return type(result) == "table" and result or {}
 end
 
 function M.close()
